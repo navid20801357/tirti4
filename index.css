@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent; /* Removes blue highlight on tap for mobile */
+}
+
+/* Ensure all media scales correctly within its container */
+img, video, iframe, svg {
+    max-width: 100%;
+    height: auto;
+}

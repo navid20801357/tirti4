@@ -1,0 +1,8 @@
+{
+  "name": "tirti",
+  "description": "A multi-step, visually appealing, and user-friendly registration application for new drivers. The form collects personal information, vehicle details, and required documents in a sequential process.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
